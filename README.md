@@ -1,4 +1,4 @@
-# 🔗 In-Memory URL Shortener (Bitly Clone)  
+# 🔗 URL Shortener (Bitly Clone)  
 **Backend: Node.js + Express | Frontend: React (Single Page) | Storage: In-Memory**
 
 A high-performance **Bitly-like URL Shortener** built using **Node.js, Express, and React** that stores all data in **memory (no database)**. This project demonstrates **core backend engineering fundamentals** such as:
